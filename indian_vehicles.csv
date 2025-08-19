@@ -1,0 +1,11 @@
+Vehicle,Type,Showroom_Price,Mileage_kmpl,Engine_CC,Fuel_Capacity_L,Torque_Nm,Power_HP,Seating_Capacity,Transmission,Fuel_Type,Color_Options
+Bajaj Pulsar 150,Sports Bike,120000,45,150,15.0,13.4,14.0,2,5-speed,Petrol,"Red, Black, Blue"
+TVS Apache RTR 160,Sports Bike,115000,40,160,12.0,13.9,15.2,2,5-speed,Petrol,"Red, Black, White"
+Hero Splendor Plus,Commuter,70000,80,100,9.5,8.05,7.9,2,4-speed,Petrol,"Black, Red, Blue"
+Royal Enfield Classic 350,Cruiser,190000,35,350,13.0,28.0,20.2,2,5-speed,Petrol,"Black, Silver, Blue"
+KTM Duke 200,Naked Bike,180000,35,200,13.5,19.5,25.0,2,6-speed,Petrol,"Orange, Black, White"
+Honda Activa 6G,Scooter,75000,60,110,5.3,8.84,7.68,2,CVT,Petrol,"Red, Black, Grey"
+Yamaha MT 15,Naked Bike,165000,50,155,10.0,14.7,18.5,2,6-speed,Petrol,"Blue, Black, Metallic"
+Suzuki Access 125,Scooter,85000,55,125,5.6,10.0,8.7,2,CVT,Petrol,"Black, Blue, Red"
+Hero Xtreme 160R,Sports Bike,125000,45,160,12.0,14.0,15.0,2,5-speed,Petrol,"Red, Blue, Black"
+Jawa Forty Two,Cruiser,175000,35,293,14.0,27.0,27.0,2,6-speed,Petrol,"Black, Maroon, Silver"
